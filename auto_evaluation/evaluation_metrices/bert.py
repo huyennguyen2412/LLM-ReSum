@@ -1,6 +1,10 @@
+"""
+BERT score calculation for summarization evaluation.
+"""
 import bert_score
-from add_and_save import update_and_save_df
+from ..add_and_save import update_and_save_df
 import pandas as pd
+from typing import List
 
 class BertScore:
     def __init__(self, df, summary_column='decoded', article_column='article',output_file_path = r"output/all_evaluation_scores.csv",lang='en', model_type='google-bert/bert-base-uncased', num_layers=8, verbose=False, idf=False,

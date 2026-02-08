@@ -1,7 +1,11 @@
+"""
+ROUGE score calculation for summarization evaluation.
+"""
 from rouge_score import rouge_scorer
-from add_and_save import concat_and_save_df
+from ..add_and_save import concat_and_save_df
 import pandas as pd
 import logging
+from typing import Dict, Union
 
 # Set the logging level to WARNING to suppress INFO messages
 logging.getLogger('absl').setLevel(logging.WARNING)
